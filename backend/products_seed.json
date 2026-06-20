@@ -1,0 +1,274 @@
+[
+  {
+    "name": "Sony WH-1000XM5 Wireless Headphones",
+    "description": "Industry-leading noise cancellation, crystal clear hands-free calling, and up to 30 hours of battery life. Premium over-ear headphones with adaptive sound control.",
+    "category": "Electronics",
+    "price": 18500,
+    "image": "https://images.unsplash.com/photo-1505740420928-5e560c06d30e?w=800&q=80",
+    "stock": 45
+  },
+  {
+    "name": "Apple iPad Pro 12.9-inch M2",
+    "description": "Mind-blowing performance with the M2 chip. Brilliant Liquid Retina XDR display. The ultimate tablet for professionals and creatives.",
+    "category": "Electronics",
+    "price": 65000,
+    "image": "https://images.unsplash.com/photo-1544244015-0df4b3ffc6b0?w=800&q=80",
+    "stock": 25
+  },
+  {
+    "name": "Canon EOS R5 Mirrorless Camera",
+    "description": "Professional-grade full-frame mirrorless camera. Captures stunning 45 megapixel stills and cinematic 8K video for photographers and filmmakers.",
+    "category": "Electronics",
+    "price": 245000,
+    "image": "https://images.unsplash.com/photo-1516035069371-29a1b244cc32?w=800&q=80",
+    "stock": 15
+  },
+  {
+    "name": "Bose SoundLink Portable Speaker",
+    "description": "Deep, loud, and immersive 360-degree sound. Water-resistant, highly durable, and perfect for on-the-go listening with 12-hour battery life.",
+    "category": "Electronics",
+    "price": 8900,
+    "image": "https://images.unsplash.com/photo-1608043152269-423dbba4e7e1?w=800&q=80",
+    "stock": 65
+  },
+  {
+    "name": "Apple MacBook Pro 14-inch M3",
+    "description": "Supercharged by M3 Pro chip. Stunning Liquid Retina XDR display, up to 18 hours of battery life, and professional-grade connectivity.",
+    "category": "Electronics",
+    "price": 125000,
+    "image": "https://images.unsplash.com/photo-1517336714731-489689fd1ca8?w=800&q=80",
+    "stock": 10
+  },
+  {
+    "name": "Nike Air Max 270 React",
+    "description": "Experience unparalleled comfort with the tallest Air unit yet. Sleek modern design combining athletic performance with street-ready style.",
+    "category": "Fashion",
+    "price": 9500,
+    "image": "https://images.unsplash.com/photo-1542291026-7eec264c27ff?w=800&q=80",
+    "stock": 85
+  },
+  {
+    "name": "Levi's Original 501 Straight Fit Jeans",
+    "description": "The blueprint for every pair of jeans in existence. Classic straight fit with signature button fly and authentic heavyweight denim feel.",
+    "category": "Fashion",
+    "price": 4800,
+    "image": "https://images.unsplash.com/photo-1542272604-787c3835535d?w=800&q=80",
+    "stock": 120
+  },
+  {
+    "name": "Patagonia Nano Puff Insulated Jacket",
+    "description": "Warm, windproof, and water-resistant. Highly compressible PrimaLoft insulation that maintains warmth even when wet.",
+    "category": "Fashion",
+    "price": 13500,
+    "image": "https://images.unsplash.com/photo-1551028719-00167b16eac5?w=800&q=80",
+    "stock": 40
+  },
+  {
+    "name": "Vans Classic Slip-On Canvas Sneakers",
+    "description": "The iconic slip-on that started it all. Sturdy canvas upper, elastic side accents, and original waffle outsoles for everyday comfort.",
+    "category": "Fashion",
+    "price": 3600,
+    "image": "https://images.unsplash.com/photo-1525966222134-fcfa99b8ae77?w=800&q=80",
+    "stock": 200
+  },
+  {
+    "name": "Adidas Ultraboost Running Shoes",
+    "description": "Responsive Boost midsole returns energy with every stride. Primeknit upper adapts to your foot for a supportive, sock-like fit.",
+    "category": "Fashion",
+    "price": 11200,
+    "image": "https://images.unsplash.com/photo-1556906781-9a412961c28c?w=800&q=80",
+    "stock": 75
+  },
+  {
+    "name": "Handcrafted Ceramic Coffee Mug Set",
+    "description": "Set of 4 artisan mugs handcrafted by expert potters. Ergonomic, double-walled ceramic keeps your coffee hot while feeling great in your hands.",
+    "category": "Home & Living",
+    "price": 2100,
+    "image": "https://images.unsplash.com/photo-1514228742587-6b1558fcca3d?w=800&q=80",
+    "stock": 150
+  },
+  {
+    "name": "Modern LED Articulating Desk Lamp",
+    "description": "Illuminate your workspace with this sleek adjustable LED lamp. Variable color temperature from warm to daylight, touch-dimmable brightness.",
+    "category": "Home & Living",
+    "price": 5100,
+    "image": "https://images.unsplash.com/photo-1507473885765-e6ed057f782c?w=800&q=80",
+    "stock": 110
+  },
+  {
+    "name": "100% French Flax Linen Duvet Cover Set",
+    "description": "Breathable, incredibly soft, and gets better with every wash. Perfect for year-round comfort. Includes duvet cover and two pillowcases.",
+    "category": "Home & Living",
+    "price": 11200,
+    "image": "https://images.unsplash.com/photo-1522771739844-6a9f6d5f14af?w=800&q=80",
+    "stock": 35
+  },
+  {
+    "name": "Himalayan Pink Salt Rock Lamp",
+    "description": "Authentic hand-carved Himalayan salt crystal. Emits a warm calming amber glow that enhances the ambiance and air quality of any room.",
+    "category": "Home & Living",
+    "price": 1800,
+    "image": "https://images.unsplash.com/photo-1544816155-12df9643f363?w=800&q=80",
+    "stock": 75
+  },
+  {
+    "name": "Chanel Bleu De Chanel Eau De Parfum",
+    "description": "A woody aromatic fragrance for the modern man. Deep, sensual, and profoundly captivating with notes of citrus, cedar, and sandalwood.",
+    "category": "Beauty & Personal Care",
+    "price": 8600,
+    "image": "https://images.unsplash.com/photo-1523293115678-d2e5e8c1ab17?w=800&q=80",
+    "stock": 60
+  },
+  {
+    "name": "Dyson Supersonic Hair Dryer",
+    "description": "Fast drying without extreme heat. Engineered for different hair types, protecting natural shine and preventing heat damage with intelligent heat control.",
+    "category": "Beauty & Personal Care",
+    "price": 25500,
+    "image": "https://images.unsplash.com/photo-1522337660859-02fbefca4702?w=800&q=80",
+    "stock": 25
+  },
+  {
+    "name": "Vitamin C Radiance Brightening Serum",
+    "description": "A potent daily antioxidant serum that brightens skin tone, reduces dark spots, and promotes collagen production for a youthful, radiant glow.",
+    "category": "Beauty & Personal Care",
+    "price": 2900,
+    "image": "https://images.unsplash.com/photo-1620916566398-39f1143ab7be?w=800&q=80",
+    "stock": 140
+  },
+  {
+    "name": "Aesop Resurrection Aromatique Hand Wash",
+    "description": "A gentle formulation containing oils of Orange, Rosemary, and Lavender to effectively cleanse and nourish the hands without drying them.",
+    "category": "Beauty & Personal Care",
+    "price": 2350,
+    "image": "https://images.unsplash.com/photo-1608248593842-886d3cb217bd?w=800&q=80",
+    "stock": 80
+  },
+  {
+    "name": "Apple Watch Series 9 Midnight Aluminum",
+    "description": "The ultimate device for a healthy life. Advanced health sensors, brighter always-on display, and the powerful S9 chip. Water resistant to 50m.",
+    "category": "Accessories",
+    "price": 23500,
+    "image": "https://images.unsplash.com/photo-1523275335684-37898b6baf30?w=800&q=80",
+    "stock": 120
+  },
+  {
+    "name": "Ray-Ban Classic Wayfarer Sunglasses",
+    "description": "The most recognizable style in sunglasses history. Classic black acetate frame with green G-15 lenses providing 100% UV protection.",
+    "category": "Accessories",
+    "price": 9700,
+    "image": "https://images.unsplash.com/photo-1511499767150-a48a237f0083?w=800&q=80",
+    "stock": 150
+  },
+  {
+    "name": "Daniel Wellington Classic Petite Watch",
+    "description": "An elegant minimalist timepiece featuring an ultra-thin 28mm dial and genuine Italian leather strap. Japanese quartz movement.",
+    "category": "Accessories",
+    "price": 13600,
+    "image": "https://images.unsplash.com/photo-1524592094714-0f0654e20314?w=800&q=80",
+    "stock": 40
+  },
+  {
+    "name": "Nomatic Everyday Minimalist Backpack",
+    "description": "The perfect backpack for daily commutes and travel. Water-resistant, expandable up to 24L, with over 20 innovative organizational pockets.",
+    "category": "Accessories",
+    "price": 16500,
+    "image": "https://images.unsplash.com/photo-1553062407-98eeb64c6a62?w=800&q=80",
+    "stock": 42
+  },
+  {
+    "name": "YETI Rambler 20oz Insulated Tumbler",
+    "description": "Double-wall vacuum insulated tumbler that keeps your morning coffee hot or iced tea cold until the very last sip. Dishwasher safe.",
+    "category": "Sports & Outdoors",
+    "price": 2100,
+    "image": "https://images.unsplash.com/photo-1614730321146-b6fa6a46bcb4?w=800&q=80",
+    "stock": 300
+  },
+  {
+    "name": "Manduka PRO Yoga Mat 6mm",
+    "description": "The #1 yoga mat recommended by teachers worldwide. Unmatched density and cushioning for joint protection, with a lifetime guarantee.",
+    "category": "Sports & Outdoors",
+    "price": 7700,
+    "image": "https://images.unsplash.com/photo-1601925260368-ae2f83cf8b7f?w=800&q=80",
+    "stock": 65
+  },
+  {
+    "name": "Hydro Flask Standard Mouth Water Bottle",
+    "description": "TempShield insulation keeps beverages cold up to 24 hours and hot up to 12 hours. Eliminates condensation. BPA-free and durable.",
+    "category": "Sports & Outdoors",
+    "price": 2400,
+    "image": "https://images.unsplash.com/photo-1602143407151-7111542de6e8?w=800&q=80",
+    "stock": 180
+  },
+  {
+    "name": "Fitbit Charge 6 Advanced Fitness Tracker",
+    "description": "Advanced health tracking with built-in GPS, heart rate monitor, sleep analysis, and up to 7 days of battery life. Your ultimate workout companion.",
+    "category": "Sports & Outdoors",
+    "price": 9500,
+    "image": "https://images.unsplash.com/photo-1576243345690-4e4b79b63288?w=800&q=80",
+    "stock": 90
+  },
+  {
+    "name": "Meguiar's Ultimate Liquid Car Wax",
+    "description": "Advanced synthetic polymer formula provides maximum protection, durability, depth of color, and mirror-like reflectivity for your vehicle.",
+    "category": "Automotive",
+    "price": 1500,
+    "image": "https://images.unsplash.com/photo-1600880292089-90a7e086ee0c?w=800&q=80",
+    "stock": 120
+  },
+  {
+    "name": "NOCO Boost Plus GB40 Jump Starter",
+    "description": "1000 Amp 12-Volt UltraSafe Lithium Jump Starter. Safely jump start a dead battery in seconds on gasoline and diesel engines up to 6 liters.",
+    "category": "Automotive",
+    "price": 6000,
+    "image": "https://images.unsplash.com/photo-1533090481720-856c6e3c1fdc?w=800&q=80",
+    "stock": 45
+  },
+  {
+    "name": "WeatherTech Custom Fit FloorLiners",
+    "description": "Laser measured for a perfect fit. Provides absolute interior protection against mud, fluids, debris, and everyday wear and tear.",
+    "category": "Automotive",
+    "price": 11300,
+    "image": "https://images.unsplash.com/photo-1549317661-bd32c8ce0db2?w=800&q=80",
+    "stock": 30
+  },
+  {
+    "name": "Chemical Guys Complete Car Wash Kit",
+    "description": "16-piece professional wash and detailing kit. Everything you need to clean, maintain, and protect your vehicle's exterior and interior.",
+    "category": "Automotive",
+    "price": 7200,
+    "image": "https://images.unsplash.com/photo-1520340356584-f9917d1eea6f?w=800&q=80",
+    "stock": 55
+  },
+  {
+    "name": "Keychron Q1 Pro Mechanical Keyboard",
+    "description": "A fully customizable 75% layout mechanical keyboard with full aluminum CNC machined body, hot-swappable switches, and QMK/VIA support.",
+    "category": "Office & Stationery",
+    "price": 11800,
+    "image": "https://images.unsplash.com/photo-1595225476474-87563907a212?w=800&q=80",
+    "stock": 30
+  },
+  {
+    "name": "Moleskine Classic Hardcover Notebook",
+    "description": "The classic reliable creative companion. Rounded corners, 240 ivory-colored pages, elastic closure, and expandable inner pocket.",
+    "category": "Office & Stationery",
+    "price": 1350,
+    "image": "https://images.unsplash.com/photo-1531346878377-a5be20888e57?w=800&q=80",
+    "stock": 250
+  },
+  {
+    "name": "Lamy Safari Fountain Pen",
+    "description": "Timeless design and perfect ergonomics. Sturdy ABS plastic body, flexible brass wire clip, and a finely polished stainless steel nib.",
+    "category": "Office & Stationery",
+    "price": 1750,
+    "image": "https://images.unsplash.com/photo-1583485088034-697b5bc54ccd?w=800&q=80",
+    "stock": 180
+  },
+  {
+    "name": "Herman Miller Aeron Ergonomic Chair",
+    "description": "The benchmark for ergonomic office seating. Breathable Pellicle suspension, 8Z Pellicle zones, and fully adjustable PostureFit SL support.",
+    "category": "Office & Stationery",
+    "price": 72000,
+    "image": "https://images.unsplash.com/photo-1505843490538-5133c6c7d0e1?w=800&q=80",
+    "stock": 12
+  }
+]
