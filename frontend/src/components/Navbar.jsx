@@ -127,7 +127,7 @@ const Navbar = () => {
 
             <Link to="/" className="brand mobile-brand" onClick={closeMobilePanels}>
               <span className="brand-icon">🛍️</span>
-              <span className="brand-text">ShopHub</span>
+              <span className="brand-text">MyShop</span>
             </Link>
 
             <div className="mobile-top-actions">
@@ -210,7 +210,7 @@ const Navbar = () => {
             {/* Logo */}
             <Link to="/" className="brand">
               <span className="brand-icon">🛍️</span>
-              <span className="brand-text">ShopHub</span>
+              <span className="brand-text">eShop</span>
             </Link>
 
             {/* Explore / Category dropdown */}

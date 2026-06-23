@@ -68,10 +68,10 @@ const Footer = () => {
           <div className="footer-brand-col">
             <Link to="/" className="footer-logo">
               <span className="footer-logo-icon">🛍️</span>
-              <span className="footer-logo-text">ShopHub</span>
+              <span className="footer-logo-text">eShop</span>
             </Link>
             <p className="footer-brand-desc">
-              ShopHub is your one-stop destination for premium products at unbeatable prices.
+              eShop is your one-stop destination for premium products at unbeatable prices.
               Trusted by thousands of customers across Ethiopia and beyond.
             </p>
           </div>
@@ -176,10 +176,10 @@ const Footer = () => {
         <div className="footer-bottom-inner new-footer-bottom">
           <div className="footer-bottom-left">
             <p className="footer-copy">
-              Copyright © {year} ShopHub Co. All rights reserved.
+              Copyright © {year} eShop Co. All rights reserved.
             </p>
           </div>
-          
+
           <div className="footer-legal-links">
             <Link to="/info/terms">Terms & Conditions</Link>
             <span className="bullet-point">•</span>
@@ -189,34 +189,34 @@ const Footer = () => {
             <span className="bullet-point">•</span>
             <Link to="/info/contact">Contact Us</Link>
           </div>
-          
+
           <div className="footer-bottom-right">
             <span className="follow-text">Follow Us</span>
             <div className="footer-social-row">
               <a href="https://facebook.com/bati-jano" target="_blank" rel="noreferrer" className="footer-social-btn fb-icon" aria-label="Facebook">
-                <svg viewBox="0 0 24 24" aria-hidden="true" fill="currentColor"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z"/></svg>
+                <svg viewBox="0 0 24 24" aria-hidden="true" fill="currentColor"><path d="M18 2h-3a5 5 0 0 0-5 5v3H7v4h3v8h4v-8h3l1-4h-4V7a1 1 0 0 1 1-1h3z" /></svg>
               </a>
               <a href="https://instagram.com/bati_jano" target="_blank" rel="noreferrer" className="footer-social-btn ig-icon" aria-label="Instagram">
-                <svg viewBox="0 0 24 24" aria-hidden="true" fill="currentColor"><rect x="2" y="2" width="20" height="20" rx="5" ry="5"/><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z"/><line x1="17.5" y1="6.5" x2="17.51" y2="6.5"/></svg>
+                <svg viewBox="0 0 24 24" aria-hidden="true" fill="currentColor"><rect x="2" y="2" width="20" height="20" rx="5" ry="5" /><path d="M16 11.37A4 4 0 1 1 12.63 8 4 4 0 0 1 16 11.37z" /><line x1="17.5" y1="6.5" x2="17.51" y2="6.5" /></svg>
               </a>
               <a href="https://youtube.com" target="_blank" rel="noreferrer" className="footer-social-btn yt-icon" aria-label="YouTube">
-                <svg viewBox="0 0 24 24" aria-hidden="true" fill="currentColor"><path d="M22.54 6.42a2.78 2.78 0 0 0-1.95-1.96C18.88 4 12 4 12 4s-6.88 0-8.59.46a2.78 2.78 0 0 0-1.95 1.96A29 29 0 0 0 1 12a29 29 0 0 0 .46 5.58A2.78 2.78 0 0 0 3.41 19.6C5.12 20 12 20 12 20s6.88 0 8.59-.46a2.78 2.78 0 0 0 1.95-1.95A29 29 0 0 0 23 12a29 29 0 0 0-.46-5.58z"/><polygon fill="#fff" points="9.75 15.02 15.5 12 9.75 8.98 9.75 15.02"/></svg>
+                <svg viewBox="0 0 24 24" aria-hidden="true" fill="currentColor"><path d="M22.54 6.42a2.78 2.78 0 0 0-1.95-1.96C18.88 4 12 4 12 4s-6.88 0-8.59.46a2.78 2.78 0 0 0-1.95 1.96A29 29 0 0 0 1 12a29 29 0 0 0 .46 5.58A2.78 2.78 0 0 0 3.41 19.6C5.12 20 12 20 12 20s6.88 0 8.59-.46a2.78 2.78 0 0 0 1.95-1.95A29 29 0 0 0 23 12a29 29 0 0 0-.46-5.58z" /><polygon fill="#fff" points="9.75 15.02 15.5 12 9.75 8.98 9.75 15.02" /></svg>
               </a>
               <a href="https://x.com/moonba1212" target="_blank" rel="noreferrer" className="footer-social-btn x-icon" aria-label="X / Twitter">
-                <svg viewBox="0 0 24 24" aria-hidden="true" fill="currentColor"><path d="M4 4l16 16M4 20 20 4"/></svg>
+                <svg viewBox="0 0 24 24" aria-hidden="true" fill="currentColor"><path d="M4 4l16 16M4 20 20 4" /></svg>
               </a>
             </div>
           </div>
         </div>
       </div>
-      
+
       {/* Floating Scroll to Top */}
-      <button 
-        className={`scroll-to-top-btn ${showScroll ? 'visible' : ''}`} 
-        onClick={scrollToTop} 
+      <button
+        className={`scroll-to-top-btn ${showScroll ? 'visible' : ''}`}
+        onClick={scrollToTop}
         aria-label="Scroll to top"
       >
-        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m18 15-6-6-6 6"/><path d="m18 9-6-6-6 6"/></svg>
+        <svg viewBox="0 0 24 24" aria-hidden="true"><path d="m18 15-6-6-6 6" /><path d="m18 9-6-6-6 6" /></svg>
       </button>
     </footer>
   );
