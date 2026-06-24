@@ -1,4 +1,4 @@
-## MERN E-Commerce Application
+##E-Commerce Application(MyShop)
 
 Full-stack e-commerce app built with MongoDB, Express, React, and Node.js.
 The project includes JWT authentication, product discovery flows, cart and checkout, order history, account dashboard, and mobile-focused UX.
