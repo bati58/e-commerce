@@ -47,7 +47,7 @@ const LoginPage = () => {
       <div className="auth-form-side">
         <div className="auth-form-container">
           <Link to="/" className="auth-brand">
-            <span className="auth-brand-text">ShopHub</span>
+            <span className="auth-brand-text">MyShop</span>
           </Link>
 
           <div className="auth-form-header">

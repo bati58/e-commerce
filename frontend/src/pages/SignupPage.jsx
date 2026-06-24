@@ -33,7 +33,7 @@ const SignupPage = () => {
       <div className="auth-visual signup-visual">
         <div className="auth-visual-content">
           <div className="auth-visual-icon">🚀</div>
-          <h2>Join ShopHub</h2>
+          <h2>Join MyShop</h2>
           <p>Create your free account and start shopping from thousands of premium products.</p>
           <div className="auth-visual-features">
             <div className="auth-feature"><span>🎁</span> Get exclusive member-only deals</div>
@@ -46,7 +46,7 @@ const SignupPage = () => {
       <div className="auth-form-side">
         <div className="auth-form-container">
           <Link to="/" className="auth-brand">
-            <span className="auth-brand-text">ShopHub</span>
+            <span className="auth-brand-text">MyShop</span>
           </Link>
 
           <div className="auth-form-header">
